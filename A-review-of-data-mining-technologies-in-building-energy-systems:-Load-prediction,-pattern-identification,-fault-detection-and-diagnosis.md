@@ -1,5 +1,5 @@
-** Summarized by Anoja Muthucumaru: 
-** Formatted by Chi Zhang:
+** Summarized by： Anoja Muthucumaru <br>
+** Formatted by： Chi Zhang <br>
 
 ### Literature review in relation to Modern Niagara
 
