@@ -1,3 +1,5 @@
+** Summarized and formatted by: Chi Zhang
+
 ### ***Topic***: automated fault detection and diagnostic (AFDD)
 
 #### 1. Introduction
