@@ -1,2 +1,2 @@
-List of Literature
+List of Reviewing Literature
 * [Development and implementation of automated fault detection and diagnostics for building systems: A review](https://github.com/chuiyunjun/aps490/wiki/Development-and-implementation-of-automated-fault-detection-and-diagnostics-for-building-systems:-A-review)
