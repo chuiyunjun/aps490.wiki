@@ -40,14 +40,14 @@ For association rule, mining-based methods, “the proposed framework consisted 
 “The performance of the unsupervised data mining-based methods depends on the quality of data significantly.” (Zhao, Zhang , Zhang, & Wan, 2020, p. 160)
 
 ### Key Figure:
-![1632951225(1)](https://user-images.githubusercontent.com/23529452/135352009-51474813-f4ce-4ae6-9f0d-3f069c5e0e7e.jpg)
+![1632951225(1)](https://user-images.githubusercontent.com/23529452/135352009-51474813-f4ce-4ae6-9f0d-3f069c5e0e7e.jpg)<br>
 (Zhao, Zhang , Zhang, & Wan, 2020, p. 150)
 
 
-![image](https://user-images.githubusercontent.com/23529452/135352239-eba458cf-530b-424e-935a-ae3e2693b5c3.png)
+![image](https://user-images.githubusercontent.com/23529452/135352239-eba458cf-530b-424e-935a-ae3e2693b5c3.png)<br>
 (Zhao, Zhang , Zhang, & Wan, 2020, p. 153)
 
-![image](https://user-images.githubusercontent.com/23529452/135352308-deec8667-de2c-4b93-86e4-7cf47515750a.png)
+![image](https://user-images.githubusercontent.com/23529452/135352308-deec8667-de2c-4b93-86e4-7cf47515750a.png)<br>
  (Zhao, Zhang , Zhang, & Wan, 2020, p. 154)
 
 
