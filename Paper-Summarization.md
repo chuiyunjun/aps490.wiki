@@ -1,3 +1,4 @@
 List of Reviewing Literature
 * [Development and implementation of automated fault detection and diagnostics for building systems: A review](https://github.com/chuiyunjun/aps490/wiki/Development-and-implementation-of-automated-fault-detection-and-diagnostics-for-building-systems:-A-review)
 * [A review of data mining technologies in building energy systems: Load prediction, pattern identification, fault detection and diagnosis](https://github.com/chuiyunjun/aps490/wiki/A-review-of-data-mining-technologies-in-building-energy-systems:-Load-prediction,-pattern-identification,-fault-detection-and-diagnosis)
+* [Fault detection and diagnosis of large scale HVAC systems in buildings using data driven methods: A comprehensive review](https://github.com/chuiyunjun/aps490/wiki/Fault-detection-and-diagnosis-of-large-scale-HVAC-systems-in-buildings-using-data-driven-methods:-A-comprehensive-review)
